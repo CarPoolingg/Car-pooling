@@ -8,7 +8,7 @@ Wieloplatformowa aplikacja (iOS, Android, Windows) wspierająca codzienne dojazd
 - Gabriel Smyk
 - Daniel Wawrzos
 - Jan Praga
-- Jakub Bandurski
+- Jakub Bandosz
 - Anna Kalinowska
 
 ## 🎯 Funkcjonalności i Założenia Systemu
