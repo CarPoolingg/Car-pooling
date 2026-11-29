@@ -36,6 +36,22 @@ Wieloplatformowa aplikacja (iOS, Android, Windows) wspierająca codzienne dojazd
 - `/lib` – Kod źródłowy aplikacji Flutter (ekrany, modele, serwisy API, logika biznesowa).
 - `.env.example` – Szablon wymaganych zmiennych środowiskowych (adres i klucze bazy online).
 
+## 🎨 Projekt Graficzny (UI/UX Design)
+
+Projekt interfejsu użytkownika aplikacji Carpooling został przygotowany w narzędziu Figma.
+
+### Projekt w Figma
+
+Pełny projekt graficzny, makiety ekranów oraz koncepcja interfejsu dostępne są pod poniższym linkiem:
+
+https://www.figma.com/design/Xwk4itbuLL8Q7YJyxZdF4V/projekt?node-id=0-1&t=bCEnC6AM7hcC3w4F-1
+
+### Materiały projektowe
+
+Pliki graficzne i eksporty ekranów aplikacji przechowywane są w repozytorium w katalogu:
+
+`docs/design/screenshots/`
+
 ## 💻 Technologie
 - **Frontend (Multiplatform):** Flutter, Dart (wsparcie dla Windows, iOS, Android)
 - **Backend i Baza Danych (Online):** Supabase (PostgreSQL + Auth), Stripe
